@@ -46,8 +46,8 @@
   },
   {
     "repo": "garrytan/gstack",
-    "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
-    "kind": "skills soltas"
+    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+    "kind": "plugin"
   },
   {
     "repo": "Graphify-Labs/graphify",
