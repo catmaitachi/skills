@@ -54,12 +54,6 @@
       "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "strict": false,
       "skills": [
-        "./config/quality/skill-templates/green-prs",
-        "./config/quality/skill-templates/merge-batch",
-        "./config/quality/skill-templates/merge-prs",
-        "./config/quality/skill-templates/quality-scan",
-        "./config/quality/skill-templates/sweep-reds",
-        "./config/quality/skill-templates/validate-release-green",
         "./skills/cli-a2a",
         "./skills/cli-backup-sync",
         "./skills/cli-batches",
