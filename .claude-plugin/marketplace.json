@@ -51,7 +51,7 @@
         "source": "github",
         "repo": "cheaper-inference/OmniRoute"
       },
-      "description": "~11.8B free tokens a month. 505 providers, 76 with free access. 297 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "strict": false,
       "skills": [
         "./skills/cli-a2a",
@@ -125,14 +125,6 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
     },
     {
-      "name": "Understand-Anything",
-      "source": {
-        "source": "github",
-        "repo": "Egonex-AI/Understand-Anything"
-      },
-      "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more."
-    },
-    {
       "name": "hyperframes",
       "source": {
         "source": "github",
@@ -164,6 +156,14 @@
         "repo": "JuliusBrussee/caveman"
       },
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable."
+    },
+    {
+      "name": "Understand-Anything",
+      "source": {
+        "source": "github",
+        "repo": "KnowifyLab/Understand-Anything"
+      },
+      "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more."
     },
     {
       "name": "taste-skill",
