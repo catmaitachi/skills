@@ -82,7 +82,7 @@
   {
     "repo": "Leonxlnx/taste-skill",
     "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-    "kind": "skills soltas"
+    "kind": "plugin"
   },
   {
     "repo": "mattpocock/skills",
